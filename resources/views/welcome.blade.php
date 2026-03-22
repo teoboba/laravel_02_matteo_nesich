@@ -41,6 +41,7 @@
             <div class="card-body">
                 <h3>{{$articolo['titolo']}}</h3>
                 <p>{{$articolo['contenuto']}}</p>
+                <a href="{{route('articolo.dettaglio', ['id' => $articolo['id']])}}" class="btn btn-primary">informazioni aggiuntive</a>
             </div>
         </div>
         @endforeach
